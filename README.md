@@ -1,7 +1,6 @@
 # SOC-Analyst-Notes
 My personal notes and learning resources for SOC analysis.
-# SOC Analyst Notes
-
+## SOC Analyst Notes
 A beginner-friendly collection of notes, commands, and practical examples for learning Security Operations Center (SOC) analysis.
 
 ## About This Project
